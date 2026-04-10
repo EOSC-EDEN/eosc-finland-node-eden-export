@@ -1,0 +1,11 @@
+[
+  {"id": "trl-1", "name": "TRL 1", "description": "Basic principles observed"},
+  {"id": "trl-2", "name": "TRL 2", "description": "Technology concept formulated"},
+  {"id": "trl-3", "name": "TRL 3", "description": "Experimental proof of concept"},
+  {"id": "trl-4", "name": "TRL 4", "description": "Technology validated in lab"},
+  {"id": "trl-5", "name": "TRL 5", "description": "Technology validated in relevant environment"},
+  {"id": "trl-6", "name": "TRL 6", "description": "Technology demonstrated in relevant environment"},
+  {"id": "trl-7", "name": "TRL 7", "description": "System prototype demonstration in operational environment"},
+  {"id": "trl-8", "name": "TRL 8", "description": "System complete and qualified"},
+  {"id": "trl-9", "name": "TRL 9", "description": "Actual system proven in operational environment"}
+]

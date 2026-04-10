@@ -1,0 +1,7 @@
+[
+  {"id": "access_mode-free", "name": "Free", "description": "Users can freely access the Resource provided, registration may be needed"},
+  {"id": "access_mode-free_conditionally", "name": "Free Conditionally", "description": "Access granted through defined policies for sponsored use"},
+  {"id": "access_mode-paid", "name": "Paid", "description": "Users need to pay a fee to access the Resource"},
+  {"id": "access_mode-peer_reviewed", "name": "Peer Reviewed", "description": "Selection based on scientific merit evaluation"},
+  {"id": "access_mode-other", "name": "Other", "description": "Other"}
+]

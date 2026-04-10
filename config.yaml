@@ -1,0 +1,19 @@
+# Path to wp2-repo-harvester output directory containing JSON files
+harvester_output_path: "../wp2-repo-harvester/output"
+
+# Prefix for generated service IDs
+service_id_prefix: "fi-node:eden"
+
+# Default values for fields not available from harvester output.
+# These are used when neither the harvester nor the enrichment CSV provides a value.
+defaults:
+  trl: "trl-9"
+  target_users:
+    - "target_user-researchers"
+  order_type: "order_type-open_access"
+  language_availabilities:
+    - "EN"
+  scientific_domains:
+    - scientificDomain: "scientific_domain-other"
+  categories:
+    - category: "category-aggregators_and_integrators-services"

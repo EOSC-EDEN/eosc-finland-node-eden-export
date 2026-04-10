@@ -1,0 +1,6 @@
+[
+  {"id": "order_type-fully_open_access", "name": "Fully Open Access", "description": "No ordering procedure necessary and no user authentication required"},
+  {"id": "order_type-open_access", "name": "Open Access", "description": "No ordering procedure necessary but requires user authentication"},
+  {"id": "order_type-order_required", "name": "Order Required", "description": "Resource requires an ordering procedure"},
+  {"id": "order_type-other", "name": "Other", "description": "Other"}
+]

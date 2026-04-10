@@ -1,0 +1,22 @@
+[
+  {"id": "category-compute", "name": "Compute", "description": "High-performance computing resources and scalable cloud compute capacity"},
+  {"id": "category-data_storage", "name": "Data Storage", "description": "Reliable, secure and scalable cloud storage for scientific data"},
+  {"id": "category-instrument_and_equipment", "name": "Instrument & Equipment", "description": "Access to scientific instruments and apparatus"},
+  {"id": "category-material_storage", "name": "Material Storage", "description": "Access to biological, chemical, historical, archeological, cultural storage"},
+  {"id": "category-network", "name": "Network", "description": "Ultra-fast connectivity and ubiquitous access to eInfrastructures"},
+  {"id": "category-aggregators_and_integrators-services", "name": "Aggregators & Integrators", "description": "Thematic and regional service aggregators"},
+  {"id": "category-other", "name": "Other", "description": "Miscellaneous category"},
+  {"id": "category-data_analysis", "name": "Data Analysis", "description": "Processes for data with the goal of discovering useful information"},
+  {"id": "category-data_management", "name": "Data Management", "description": "Robust, feature-rich and user-friendly data management services"},
+  {"id": "category-measurement_and_materials_analysis", "name": "Measurement & Materials Analysis", "description": "Processes and techniques for material analysis"},
+  {"id": "category-operations_and_infrastructure_management_services", "name": "Operations & Infrastructure Management Services", "description": "Infrastructure monitoring and automation tools"},
+  {"id": "category-security_and_identity", "name": "Security & Identity", "description": "Protect infrastructure and manage user identities"},
+  {"id": "category-applications", "name": "Applications", "description": "End-user applications offered-as-a-service or deployed-on-demand"},
+  {"id": "category-data", "name": "Data", "description": "Scientific datasets facilitating research activities"},
+  {"id": "category-development_resources", "name": "Development Resources", "description": "Developer tools, kits, libraries, and APIs"},
+  {"id": "category-samples", "name": "Samples", "description": "Collection, preparation and delivery of samples"},
+  {"id": "category-scholarly_communication", "name": "Scholarly Communication", "description": "Academic research dissemination channels"},
+  {"id": "category-software", "name": "Software", "description": "Software, platforms and tools offered-as-a-service or deployed-on-demand"},
+  {"id": "category-consultancy_and_support", "name": "Consultancy & Support", "description": "Professional expertise across scientific domains"},
+  {"id": "category-education_and_training", "name": "Education & Training", "description": "Specialized seminars and courses for researchers"}
+]

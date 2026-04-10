@@ -1,0 +1,10 @@
+[
+  {"id": "scientific_domain-agricultural_sciences", "name": "Agricultural Sciences", "description": "Sciences dealing with food and fibre production and processing"},
+  {"id": "scientific_domain-engineering_and_technology", "name": "Engineering & Technology", "description": "The application of science and mathematics by which the properties of matter and the sources of energy in nature are made useful to people"},
+  {"id": "scientific_domain-generic", "name": "Generic", "description": "Not targeting a specific domain"},
+  {"id": "scientific_domain-humanities", "name": "Humanities", "description": "The branches of learning that investigate human constructs and concerns as opposed to natural processes"},
+  {"id": "scientific_domain-medical_and_health_sciences", "name": "Medical & Health Sciences", "description": "The science of dealing with the maintenance of health and the prevention and treatment of disease"},
+  {"id": "scientific_domain-natural_sciences", "name": "Natural Sciences", "description": "Any of the sciences that deal with matter, energy, and their interrelations and transformations"},
+  {"id": "scientific_domain-other", "name": "Other", "description": "Other"},
+  {"id": "scientific_domain-social_sciences", "name": "Social Sciences", "description": "A branch of science that deals with the institutions and functioning of human society"}
+]

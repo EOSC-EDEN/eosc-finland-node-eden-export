@@ -1,0 +1,20 @@
+[
+  {"id": "target_user-businesses", "name": "Businesses"},
+  {"id": "target_user-funders", "name": "Funders"},
+  {"id": "target_user-innovators", "name": "Innovators"},
+  {"id": "target_user-other", "name": "Other"},
+  {"id": "target_user-policy_makers", "name": "Policy Makers"},
+  {"id": "target_user-providers", "name": "Providers"},
+  {"id": "target_user-research_communities", "name": "Research Communities"},
+  {"id": "target_user-research_groups", "name": "Research Groups"},
+  {"id": "target_user-research_infrastructure_managers", "name": "Research Infrastructure Managers"},
+  {"id": "target_user-research_managers", "name": "Research Managers"},
+  {"id": "target_user-research_networks", "name": "Research Networks"},
+  {"id": "target_user-research_organisations", "name": "Research Organisations"},
+  {"id": "target_user-research_projects", "name": "Research Projects"},
+  {"id": "target_user-researchers", "name": "Researchers"},
+  {"id": "target_user-resource_managers", "name": "Resource Managers"},
+  {"id": "target_user-provider_managers", "name": "Provider Managers"},
+  {"id": "target_user-publishers", "name": "Publishers"},
+  {"id": "target_user-students", "name": "Students"}
+]
